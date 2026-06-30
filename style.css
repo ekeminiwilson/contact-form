@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#dff7e8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:#fff;
+    width:600px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.row{
+    display:flex;
+    gap:15px;
+}
+
+.input-box{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:5px;
+    font-size:14px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.radio-group{
+    display:flex;
+    gap:15px;
+    margin:10px 0 20px;
+}
+
+.radio-box{
+    flex:1;
+    border:1px solid #ccc;
+    padding:10px;
+    border-radius:5px;
+}
+
+.checkbox{
+    margin:20px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0a7d43;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#066836;
+}
